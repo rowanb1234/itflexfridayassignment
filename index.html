@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MemeGenerator - Create & Share Memes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🎉 MemeGenerator 🎉</h1>
+        <p>Create hilarious memes in seconds!</p>
+    </header>
+
+    <nav>
+        <button id="galleryBtn" class="nav-btn active">Gallery</button>
+        <button id="generatorBtn" class="nav-btn">Create Meme</button>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="gallery-container" id="galleryContainer">
+            <!-- Memes will be loaded here -->
+        </div>
+    </section>
+
+    <!-- Meme Generator Section -->
+    <section id="generator" class="section hidden">
+        <div class="generator-container">
+            <div class="canvas-area">
+                <canvas id="memeCanvas" width="500" height="500"></canvas>
+                <button id="downloadBtn" class="btn btn-primary">Download Meme</button>
+            </div>
+            
+            <div class="controls">
+                <h3>Image</h3>
+                <input type="file" id="imageInput" accept="image/*">
+                
+                <h3>Top Text</h3>
+                <input type="text" id="topText" placeholder="Enter top text...">
+                
+                <h3>Bottom Text</h3>
+                <input type="text" id="bottomText" placeholder="Enter bottom text...">
+                
+                <h3>Text Color</h3>
+                <input type="color" id="textColor" value="#ffffff">
+                
+                <h3>Font Size</h3>
+                <input type="range" id="fontSize" min="10" max="100" value="40">
+                
+                <button id="generateBtn" class="btn btn-success">Generate Meme</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MemeGenerator - Making the internet laugh, one meme at a time! 😂</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
